@@ -4,7 +4,6 @@ Community-created facts can be found at the repositories below.
 
 Running additional facts will increase the time and resources required when managedsoftwarecenter checks in. It is recommended that you only add facts that you intend to use.
 
-Please submit a pull request if you would like to add your munki-facts repo to the list.
 
 | created by | repo | facts |
 | ---------- | ---- | ----------- |
